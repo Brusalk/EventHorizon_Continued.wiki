@@ -54,7 +54,9 @@ EH will show as a cooldown on this bar the longest cooldown of the items with it
 
 ### slotID:
 Display the cooldown/internal cooldown/playerbuff of the item located in the slot of slotID provided
+
 SlotIDs:
+
         ChestSlot = 5
 	FeetSlot = 8
 	Finger0Slot = 11
