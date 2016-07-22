@@ -1,4 +1,3 @@
-# Core Config
 This section describes how to make changes that affect how EventHorizon behaves or appears as a whole. This allows you to change things like what textures EventHorizon uses, change color scheme, frame size, anchor points, and more! 
 
 ## Files
