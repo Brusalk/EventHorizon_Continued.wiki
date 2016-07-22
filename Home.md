@@ -18,3 +18,8 @@ The big white line is the current time. Future events are on the right side, pas
 The green bars are your cast bars. They use exactly the same times that your normal cast bar would display, with all haste modifiers applied.
 
 You can also see cooldowns, DoTs, and their ticks (predicted in the future, and from the combat log in the past). EventHorizon is extremely intelligent when dealing with most things DoT/HoT-related.
+
+### Videos showing EH in action:
+Dezzimal posted a great [instructional video](http://www.youtube.com/watch?v=T6b49x87uGk) using a Shadow Priest for reference.
+
+Breakingsong [demonstrated EH](http://www.youtube.com/watch?v=mTRntgF09oI) on a Destro Warlock.
