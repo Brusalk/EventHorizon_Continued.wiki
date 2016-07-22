@@ -1,4 +1,3 @@
-# Class Config
 This section describes how to make changes that affect how EventHorizon behaves for each individual class/spec in the game. Class Configs allow you to customize what cooldowns/buffs/debuffs are shown on bars, control the visibility of bars with certain requirements, and much more!
 
 ## Files
