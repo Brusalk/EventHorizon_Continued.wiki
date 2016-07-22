@@ -57,7 +57,7 @@ Display the cooldown/internal cooldown/playerbuff of the item located in the slo
 
 SlotIDs:
 
-        ChestSlot = 5
+	ChestSlot = 5
 	FeetSlot = 8
 	Finger0Slot = 11
 	Finger1Slot = 12
