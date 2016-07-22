@@ -48,10 +48,10 @@ This section describes how to make changes that affect how EventHorizon behaves 
 
 There are 2 files per class which you can edit to change what spells/cooldowns/debuffs/buffs are shown on the bars for your class/spec:
 
-### EventHorizon_<CLASSNAME>/config.lua:
+### EventHorizon_CLASSNAME/config.lua:
 This file contains the default configuration settings for your class. **ANY CHANGE MADE IN THIS FILE _WILL_ BE LOST WHEN UPDATING EVENTHORIZON**
 
-### EventHorizon_<CLASSNAME>/myconfig.lua:
+### EventHorizon_CLASSNAME/myconfig.lua:
 This file is your playground to make changes to the default configuration settings of EventHorizon. EventHorizon will _never_ overwrite this file when being updated, so you are safe to save your configuration settings inside this file. A good strategy is to copy config.lua and rename it to myconfig.lua, then change the values you want to change.
 
 
